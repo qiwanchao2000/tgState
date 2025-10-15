@@ -1,0 +1,42 @@
+{
+  "name": "enhanced-tgstate",
+  "version": "2.0.0",
+  "description": "Enhanced tgState for Cloudflare Workers - 基於 Telegram 的增強型文件存儲系統",
+  "main": "index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy:production": "wrangler deploy --env production",
+    "tail": "wrangler tail",
+    "test": "wrangler dev --local",
+    "format": "prettier --write .",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "telegram",
+    "file-storage",
+    "cloudflare-workers",
+    "file-sharing",
+    "tgstate",
+    "chunked-upload"
+  ],
+  "author": "Enhanced tgState Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240117.0",
+    "wrangler": "^3.22.1",
+    "prettier": "^3.1.1",
+    "eslint": "^8.56.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/csznet/tgState"
+  },
+  "bugs": {
+    "url": "https://github.com/csznet/tgState/issues"
+  },
+  "homepage": "https://github.com/csznet/tgState#readme"
+}
