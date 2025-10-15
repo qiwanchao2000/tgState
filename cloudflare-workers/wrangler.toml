@@ -1,0 +1,43 @@
+name = "enhanced-tgstate"
+main = "index.js"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# 環境變量配置
+[env.production.vars]
+# 這些變量需要在 Cloudflare Dashboard 中設置
+# BOT_TOKEN = "your_telegram_bot_token"
+# CHANNEL_ID = "your_telegram_channel_id"  
+# PASSWORD = "your_access_password"
+
+# 開發環境配置
+[env.development.vars]
+# 開發環境變量
+
+# Workers 配置
+[build]
+command = ""
+
+# 路由配置（可選）
+# routes = [
+#   { pattern = "yourdomain.com/*", zone_name = "yourdomain.com" }
+# ]
+
+# KV 存儲配置（用於緩存和元數據）
+# [[kv_namespaces]]
+# binding = "CACHE"
+# id = "your_kv_namespace_id"
+# preview_id = "your_preview_kv_namespace_id"
+
+# Durable Objects 配置（用於會話管理）
+# [[durable_objects.bindings]]
+# name = "SESSIONS"
+# class_name = "SessionManager"
+
+# 限制配置
+[limits]
+# CPU 時間限制（毫秒）
+cpu_ms = 30000
+
+# 內存限制（MB）
+memory_mb = 128
