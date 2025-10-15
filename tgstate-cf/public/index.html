@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>tgState CF</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>tgState CF（Cloudflare 版）</h1>
+      <p>支援分片、續傳、重試、以及 Composite 檔案下載（含 Range）。</p>
+
+      <div class="card">
+        <label class="btn">
+          <input id="file" type="file" multiple /> 選擇檔案
+        </label>
+        <div class="row">
+          <label>分片大小（MB）</label>
+          <input id="chunkMB" type="number" value="64" min="8" max="100" />
+        </div>
+        <div class="row">
+          <label>同時上傳數</label>
+          <input id="concurrency" type="number" value="3" min="1" max="6" />
+        </div>
+        <div class="row">
+          <label>密碼（如後端有設定 PASS）</label>
+          <input id="pass" type="password" placeholder="可留空" />
+        </div>
+        <button id="start">開始上傳</button>
+      </div>
+
+      <section id="log"></section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

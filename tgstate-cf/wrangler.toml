@@ -1,0 +1,27 @@
+name = "tgstate-cf"
+main = "src/worker.ts"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[vars]
+MODE = "p"          # p 或 m
+PASS = "none"       # 設為 none 表示不啟用密碼
+BASE_URL = ""       # 例如 https://files.example.com
+
+[assets]
+directory = "public"
+
+[[kv_namespaces]]
+binding = "TG_CACHE"
+# 建立後填入 id（預覽/正式環境可各有一個）。先留空，依 README 步驟補上。
+# id = ""
+# preview_id = ""
+
+[durable_objects]
+bindings = [
+  { name = "UPLOAD_SESSIONS", class_name = "UploadSession" }
+]
+
+[[migrations]]
+tag = "v1"
+new_classes = ["UploadSession"]
